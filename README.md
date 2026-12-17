@@ -48,3 +48,4 @@ An interactive Insurance Risk Analysis Dashboard developed using **Microsoft Pow
 ---
 
 **Project Category:** Data Analytics | Business Intelligence | Insurance Analytics
+<img src="" alt="https://github.com/priyanshu0592005/Insurance-Risk-Analysis/blob/f13c06e08b9e23d8cdfeb034e93e9a8cdb99b922/DashBoard%20SS.png" width="600">
